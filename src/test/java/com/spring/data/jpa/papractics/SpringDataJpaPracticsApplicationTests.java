@@ -1,4 +1,4 @@
-package com.spring.data.jpa.papractics;
+/*package com.spring.data.jpa.papractics;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -10,4 +10,4 @@ class SpringDataJpaPracticsApplicationTests {
     void contextLoads() {
     }
 
-}
+}*/

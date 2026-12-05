@@ -49,6 +49,7 @@
     </dependencies>
 
     <build>
+        <finalName>spring-data-jpa-practics</finalName>
         <plugins>
             <plugin>
                 <groupId>org.springframework.boot</groupId>
