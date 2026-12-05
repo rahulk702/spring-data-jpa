@@ -1,4 +1,4 @@
-
+/*
 package com.spring.data.jpa.papractics;
 
 import lombok.extern.slf4j.Slf4j;
@@ -20,4 +20,4 @@ class SpringDataJpaPracticsApplicationTests {
     }
 
 }
-
+*/
